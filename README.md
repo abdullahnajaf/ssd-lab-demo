@@ -1,4 +1,4 @@
-# test_demo — SSD Lab Demo
+# ssd-lab-demo — SSD Lab Demo
 
 A small demo repository created during a **Secure Software Development (SSD)** lab session to practice Git and GitHub workflows — creating a repository, adding files, and committing changes.
 
